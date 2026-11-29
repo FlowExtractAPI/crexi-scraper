@@ -113,7 +113,7 @@ More real estate scrapers from FlowExtract API are in the [Apify Store](https://
 | Actor | What it adds |
 |---|---|
 | **[Realtor.com Scraper](https://apify.com/dz_omar/realtor-scraper?fpr=smcx63)** | Sold, Rentals & Risk Data |
-| **[Zillow Scraper](https://apify.com/dz_omar/zillow-scraper?fpr=smcx63)** | Scrape Zillow listings by location or search URL for sale, for rent, or recently sold. |
+| **[Zillow Scraper](https://apify.com/dz_omar/zillow-scraper?fpr=smcx63)** | No Result Cap, Full Photos & Zestimates |
 | **[Keller Williams Scraper](https://apify.com/dz_omar/kw-scraper?fpr=smcx63)** | kw.com Sale, Rent & Sold Listings |
 | **[Rent.com Scraper](https://apify.com/dz_omar/rent-com-scraper?fpr=smcx63)** | Floor Plans, Photos & Availability |
 | **[Idealista Scraper API](https://apify.com/dz_omar/idealista-scraper-api?fpr=smcx63)** | Any Search URL, No Result Cap & France |
@@ -162,7 +162,11 @@ See below, or open an issue on the Actor's Issues tab.
 ## Legal & compliance
 
 - **Public data only** — processes publicly available data.
-- **Rate limiting** — respects source-service limits and terms of use.
+- **Rate limiting** — a capped number of requests in flight, with back-off on retries.
 - **Data protection** — no storage of personal information or unauthorized data collection.
 - **Commercial use** — suitable for business intelligence and research.
 - No affiliation with or endorsement by Crexi is implied.
+
+---
+
+*Crexi Scraper — by FlowExtract API. Turn any website into structured data.*
